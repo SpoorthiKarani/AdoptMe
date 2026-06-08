@@ -1,0 +1,55 @@
+{
+  "animals": [
+    {
+      "id": 1,
+      "name": "Luna",
+      "animal": "dogs",
+      "breed": "Golden Retriever",
+      "location": "Chennai",
+      "age": 3,
+      "friendly": true
+    },
+    {
+      "id": 2,
+      "name": "Whiskers",
+      "animal": "cats",
+      "breed": "Siamese",
+      "location": "Bangalore",
+      "age": 1,
+      "friendly": false
+    },
+    {
+      "id": 3,
+      "name": "Barksalot",
+      "animal": "dogs",
+      "breed": "German Shepherd",
+      "location": "Mumbai",
+      "age": 5,
+      "friendly": true
+    },
+    {
+      "id": 4,
+      "animal": "dogs",
+      "breed": "Labrador",
+      "location": "Chennai",
+      "age": 3,
+      "image": "https://placedog.net/400/300?id=1"
+    },
+    {
+      "id": 5,
+      "animal": "dogs",
+      "breed": "Beagle",
+      "location": "Bangalore",
+      "age": 2,
+      "image": "https://placedog.net/400/300?id=2"
+    },
+    {
+      "id": 6,
+      "animal": "cats",
+      "breed": "Persian",
+      "location": "Mumbai",
+      "age": 1,
+      "image": "https://placekitten.com/400/300"
+    }
+  ]
+}
